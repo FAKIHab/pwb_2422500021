@@ -62,6 +62,18 @@
                     <p>Produk</p>
                 </a>
               </li>
+              <li class="nav-item">
+                <a href="<?= base_url('admin/pesanan'); ?>" class="nav-link">
+                  <i class="far fa-circle nav-icon"></i>
+                  <p>Pesanan</p>
+                </a>
+              </li>
+              <li class="nav-item">
+                <a href="<?= base_url() ?>admin/laporan" class="nav-link">
+                  <i class="far fa-circle nav-icon"></i>
+                  <p>Laporan</p>
+                </a>
+              </li>
             </ul>
           </li>
           <li class="nav-item">

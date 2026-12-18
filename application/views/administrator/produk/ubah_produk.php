@@ -53,7 +53,7 @@ if (!isset($list_gambar)) {
                     <?php foreach ($list_kategori as $kategori) : ?>
                       <option value="<?= $kategori['id_kategori'] ?>"
                         <?= ((int) $produk['categori_id'] === (int) $kategori['id_kategori']) ? 'selected' : '' ?>>
-                        <?= html_escape($kategori['nama']) ?>
+                        <?= htmlspecialchars($kategori['nama']) ?>
                       </option>
                     <?php endforeach ?>
                   </select>
@@ -101,7 +101,7 @@ if (!isset($list_gambar)) {
                   <?php foreach ($list_gambar as $gambar) : ?>
                     <div class="col-lg-3">
                       <div class="card" style="width: 18rem;">
-                        <img src="<?= base_url('uploads/produk/') . html_escape($gambar['nama_gambar']) ?>" class="card-img-top" alt="Gambar produk">
+                        <img src="<?= base_url('uploads/produk/') . htmlspecialchars($gambar['nama_gambar']) ?>" class="card-img-top" alt="Gambar produk">
                         <div class="card-body d-grid">
                           <!-- URL: admin/produk/hapus_gambar/{id_gambar}/{id_produk} -->
                           <a href="<?= base_url('admin/produk/hapus_gambar/' . $gambar['id_gambar'] . '/' . $produk['id_produk']) ?>"

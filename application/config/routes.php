@@ -85,3 +85,18 @@ $route['keranjang'] = 'keranjang_controller/index';
 $route['keranjang/tambah'] = 'keranjang_controller/tambah';
 $route['keranjang/ubah'] = 'keranjang_controller/ubah_keranjang';
 $route['keranjang/hapus'] = 'keranjang_controller/hapus_produk_keranjang';
+
+#Pesanan
+$route['pesanan'] = 'pesanan_controller/index';
+$route['pesanan/tambah'] = 'pesanan_controller/tambah_pesanan';
+
+# pembayaran (sisi pelanggan)
+$route['pembayaran/(:num)'] = 'pembayaran_controller/index/$1';
+
+# pesanan admin
+$route['admin/pesanan'] = 'administrator/admin_pesanan_controller/index';
+$route['admin/pesanan/cetak/(:num)'] = 'administrator/admin_pesanan_controller/cetak_struk/$1';
+$route['admin/pesanan/input-kirim/(:num)'] = 'administrator/admin_pesanan_controller/input_pengiriman/$1';
+$route['admin/pesanan/data-kirim/(:num)'] = 'administrator/admin_pesanan_controller/data_kirim/$1';
+$route['admin/pesanan/cetak-kirim/(:num)'] = 'administrator/admin_pesanan_controller/cetak_kirim/$1';
+$route['admin/laporan'] = 'administrator/admin_laporan_controller/index';

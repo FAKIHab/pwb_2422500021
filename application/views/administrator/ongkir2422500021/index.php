@@ -22,7 +22,7 @@
           <a href="<?= base_url('admin/ongkir2422500021/tambah') ?>" class="btn btn-primary mb-3"><i class="fa fa-plus"></i> Tambah Ongkir</a>
           <?php if ($pesan = $this->session->flashdata('message')) : ?>
             <div class="alert <?= strpos($pesan, 'Berhasil') !== false ? 'alert-success' : 'alert-danger' ?> alert-dismissible fade show" role="alert">
-              <?= html_escape($pesan) ?>
+              <?= htmlspecialchars($pesan) ?>
               <button type="button" class="close" data-dismiss="alert" aria-label="Close">
                 <span aria-hidden="true">&times;</span>
               </button>
